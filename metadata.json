@@ -1,0 +1,6 @@
+{
+  "name": "Salatu Muslim",
+  "description": "Namaz vakitleri, ezan hatırlatıcı, kıble yönü pusulası, sesli ezan ve zikirmatik uygulaması.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
